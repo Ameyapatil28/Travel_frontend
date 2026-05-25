@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Experience the future of travel with TravelAI. Plan custom multi-day agendas, find optimal flight deals, book boutique stays, and lock in travel stats using modern generative models." />
+    <title>TravelAI — Premium AI Travel Dashboard</title>
+    <script>
+      window.require = function(moduleName) {
+        if (moduleName === 'prop-types') {
+          const dummy = () => {};
+          dummy.isRequired = dummy;
+          return {
+            string: dummy,
+            number: dummy,
+            func: dummy,
+            array: dummy,
+            object: dummy,
+            bool: dummy,
+            any: dummy,
+            node: dummy,
+            element: dummy,
+            symbol: dummy,
+            arrayOf: () => dummy,
+            instanceOf: () => dummy,
+            objectOf: () => dummy,
+            oneOf: () => dummy,
+            oneOfType: () => dummy,
+            shape: () => dummy,
+            exact: () => dummy,
+          };
+        }
+        throw new Error("Module not found: " + moduleName);
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
